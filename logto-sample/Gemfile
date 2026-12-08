@@ -8,8 +8,8 @@ gem "rails", "~> 8.0.0", ">= 8.0.2"
 # The original asset pipeline for Rails [https://github.com/rails/sprockets-rails]
 gem "sprockets-rails"
 
-# Use sqlite3 as the database for Active Record
-gem "sqlite3", "~> 1.4" # Don't upgrade to 2.0, it's not compatible with Rails 7
+# Build sqlite3 1.x from source because its precompiled gems do not support Ruby 3.4.
+gem "sqlite3", "~> 1.4", force_ruby_platform: true
 
 # Use the Puma web server [https://github.com/puma/puma]
 gem "puma", ">= 5.0"
