@@ -9,7 +9,7 @@ gem "rails", "~> 8.0.0", ">= 8.0.2"
 gem "sprockets-rails"
 
 # Build sqlite3 1.x from source because its precompiled gems do not support Ruby 3.4.
-gem "sqlite3", "~> 1.4", force_ruby_platform: true
+gem "sqlite3", "~> 2.0", force_ruby_platform: true
 
 # Use the Puma web server [https://github.com/puma/puma]
 gem "puma", ">= 5.0"
